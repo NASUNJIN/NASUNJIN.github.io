@@ -27,10 +27,10 @@ const routes = [
     meta: { title: 'Data' },
   },
   {
-    path: '/submit',
-    name: 'submit',
-    component: () => import('../views/SubmitView.vue'),
-    meta: { title: 'Submit' },
+    path: '/upload',
+    name: 'upload',
+    component: () => import('../views/ExcelToJsonView.vue'),
+    meta: { title: '엑셀 업로드' },
   },
   { path: '/:pathMatch(.*)*', redirect: '/overview' },
 ]
